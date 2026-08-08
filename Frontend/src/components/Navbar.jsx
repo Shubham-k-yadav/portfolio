@@ -1,6 +1,5 @@
-import React, { useState } from 'react'
-
-const navLinks = ['Home', 'About', 'Projects', 'Skills', 'Achievements']
+import { useState } from 'react'
+import { navLinks } from '../data/portfolioData'
 
 const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false)
@@ -10,24 +9,24 @@ const Navbar = () => {
             <div className='flex items-center justify-between py-2 sm:py-3'>
                 {/* Logo */}
                 <h1 className='text-xl sm:text-2xl w-[35%] font-semibold text-white'>
-                    <a href="#"><span className='w-2.5 h-2.5 rounded-full bg-blue-400 animate-pulse shadow-[0_0_8px_#3b82f6]' />S.K Yadav</a>
+                    <a href="#"><span className='w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_#10b981]' />S.K Yadav</a>
                 </h1>
 
                 {/* Desktop Nav Links */}
                 <ul className='hidden lg:flex items-center gap-8 xl:gap-15 font-bold text-white'>
                     {navLinks.map((item) => (
                         <li key={item} className="relative group cursor-pointer">
-                            <a href={`#${item.toLowerCase()}`} className="text-white hover:text-white transition-colors duration-300">
+                            <a href={`#${item.toLowerCase()}`} className="text-gray-200 hover:text-white transition-colors duration-300">
                                 {item}
                             </a>
-                            <span className="absolute -bottom-2 left-0 w-full h-[2.5px] bg-blue-400 rounded-full shadow-[0_0_12px_#3b82f6] scale-x-0 group-hover:scale-x-100 origin-center transition-transform duration-300 ease-out" />
+                            <span className="absolute -bottom-2 left-0 w-full h-[2.5px] bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 rounded-full shadow-[0_0_12px_rgba(99,102,241,0.6)] scale-x-0 group-hover:scale-x-100 origin-center transition-transform duration-300 ease-out" />
                         </li>
                     ))}
                 </ul>
 
                 {/* CTA & Mobile Hamburger */}
                 <div className='flex items-center gap-2 sm:gap-3'>
-                    <button className="font-bold cursor-pointer bg-blue-600 px-3 sm:px-5 py-1.5 sm:py-2 rounded-xl text-white hover:bg-blue-700 transition-all text-xs sm:text-base hover:scale-105 active:scale-95 shadow-[0_0_12px_rgba(59,130,246,0.4)]">
+                    <button className="flex items-center gap-2.5 px-4 py-2 sm:py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-500 hover:to-indigo-500 text-xs sm:text-sm font-semibold w-fit shadow-[0_0_20px_rgba(99,102,241,0.3)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
                         Get In Touch
                     </button>
 
@@ -54,8 +53,8 @@ const Navbar = () => {
                     <ul className='flex flex-col gap-4 text-center'>
                         {navLinks.map((item) => (
                             <li key={item} className='relative py-1'>
-                                <a 
-                                    href={`#${item.toLowerCase()}`} 
+                                <a
+                                    href={`#${item.toLowerCase()}`}
                                     onClick={() => setMenuOpen(false)}
                                     className='block text-white hover:text-blue-400 transition-colors'
                                 >
