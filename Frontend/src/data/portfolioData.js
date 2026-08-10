@@ -127,3 +127,111 @@ export const tagColorMap = {
   'Solidity': 'bg-amber-950/70 border-amber-500/40 text-amber-300',
   'LLM': 'bg-blue-950/70 border-blue-500/40 text-blue-300',
 }
+
+export const technicalSkillsCategories = [
+  {
+    id: 'programming',
+    title: 'Programming Languages',
+    iconType: 'code',
+    borderColor: ' group-hover:border-purple-500/70',
+
+    iconBg: 'bg-purple-500',
+    glowColor: 'shadow-[0_0_25px_rgba(168,85,247,0.15)]',
+    items: [
+      { name: 'C', key: 'c' },
+      { name: 'C++', key: 'cpp' },
+      { name: 'Python', key: 'python' },
+      { name: 'Java', key: 'java' },
+      { name: 'JavaScript', key: 'javascript' },
+      { name: 'SQL', key: 'sql' },
+    ],
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    iconType: 'monitor',
+    borderColor: 'border-emerald-500/30 group-hover:border-emerald-500/70',
+
+    iconBg: 'bg-emerald-500',
+    glowColor: 'shadow-[0_0_25px_rgba(16,185,129,0.15)]',
+    items: [
+      { name: 'React.js', key: 'react' },
+      { name: 'Redux', key: 'redux' },
+      { name: 'Tailwind CSS', key: 'tailwind' },
+      { name: 'HTML5', key: 'html5' },
+      { name: 'CSS3', key: 'css3' },
+      { name: 'Figma', key: 'figma' },
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend & Database',
+    iconType: 'server',
+    borderColor: 'border-indigo-500/30 group-hover:border-indigo-500/70',
+
+    iconBg: 'bg-indigo-500',
+    glowColor: 'shadow-[0_0_25px_rgba(99,102,241,0.15)]',
+    items: [
+      { name: 'Node.js', key: 'nodejs' },
+      { name: 'Express.js', key: 'express' },
+      { name: 'MongoDB', key: 'mongodb' },
+      { name: 'MySQL', key: 'mysql' },
+      { name: 'Firebase', key: 'firebase' },
+      { name: 'REST APIs', key: 'rest' },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Tools & Others',
+    iconType: 'tools',
+    borderColor: 'border-sky-500/30 group-hover:border-sky-500/70',
+
+    iconBg: 'bg-sky-500/70',
+    glowColor: 'shadow-[0_0_25px_rgba(56,189,248,0.15)]',
+    items: [
+      { name: 'Git & GitHub', key: 'github' },
+      { name: 'VS Code', key: 'vscode' },
+      { name: 'IntelliJ IDEA', key: 'intellij' },
+      { name: 'Postman', key: 'postman' },
+    ],
+  },
+]
+
+export const coreCompetencies = [
+  {
+    title: 'Data Structures & Algorithms',
+    description: 'Strong problem-solving skills with 450+ problems solved on LeetCode.',
+    iconType: 'code',
+    accentColor: 'border-purple-500/30 hover:border-purple-500',
+    iconBg: 'bg-purple-950/80 text-purple-400 border-purple-500/40 shadow-[0_0_15px_rgba(168,85,247,0.3)]',
+    hover: "group-hover:bg-purple-500 group-hover:text-white"
+  },
+  {
+    title: 'Full Stack Development',
+    description: 'Building end-to-end web applications with MERN stack and modern tools.',
+    iconType: 'rocket',
+    accentColor: 'border-sky-500/30 hover:border-sky-500/70',
+    iconBg: 'bg-sky-950/80 text-sky-400 border-sky-500/40 shadow-[0_0_15px_rgba(56,189,248,0.3)]',
+    hover: "group-hover:bg-sky-500 group-hover:text-white",
+  },
+  {
+    title: 'System Design',
+    description: 'Knowledge of scalable system design, architecture patterns and best practices.',
+    iconType: 'layers',
+    accentColor: 'border-emerald-500/30 hover:border-emerald-500/70',
+    iconBg: 'bg-emerald-950/80 text-emerald-400 border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)]',
+    hover: "group-hover:bg-emerald-500 group-hover:text-white",
+  },
+  {
+    title: 'Problem Solving',
+    description: 'Analytical thinking and ability to solve complex real-world problems efficiently.',
+    iconType: 'puzzle',
+    accentColor: 'border-amber-500/30 hover:border-amber-500/70',
+    iconBg: 'bg-amber-950/80 text-amber-400 border-amber-500/40 shadow-[0_0_15px_rgba(245,158,11,0.3)]',
+    hover: "group-hover:bg-amber-500 group-hover:text-white",
+  },
+]
+
+
+
+

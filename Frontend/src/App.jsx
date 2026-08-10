@@ -1,6 +1,7 @@
 import Home from './components/Home'
 import About from './components/About'
 import Project from './components/Project'
+import Skills from './components/Skills'
 
 const App = () => {
   return (
@@ -8,6 +9,8 @@ const App = () => {
       <Home />
       <About />
       <Project />
+      <Skills />
+
     </div>
   )
 }
