@@ -13,8 +13,11 @@ const Project = () => {
     <section
       id="projects"
       className="w-full py-16 sm:py-24 text-white relative overflow-hidden"
-      style={{ background: 'radial-gradient(circle at center, rgba(10, 15, 36, 1) 0%, rgba(2, 4, 12, 1) 100%)' }}
     >
+      {/* Smooth Top & Bottom Section Color Blend Overlays */}
+      <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-blue-950/30 via-cyan-950/15 to-transparent pointer-events-none z-0" />
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent via-indigo-950/20 to-blue-950/30 pointer-events-none z-0" />
+
       {/* Background Glow Accents */}
       <div className="absolute top-1/3 right-0 w-96 h-96 bg-blue-600/15 rounded-full blur-[130px] pointer-events-none" />
       <div className="absolute bottom-10 left-0 w-96 h-96 bg-cyan-500/15 rounded-full blur-[130px] pointer-events-none" />
@@ -24,7 +27,7 @@ const Project = () => {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
           <div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-2">
-              My <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-500 bg-clip-text text-transparent">Projects</span>
+              My <span className="bg-gradient-to-r from-blue-400 via-blue-300 to-blue-500 bg-clip-text text-transparent">Projects</span>
             </h2>
             <div className="w-16 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full mb-6" />
 
@@ -37,7 +40,7 @@ const Project = () => {
             href="https://github.com/Shubham-k-yadav"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-500 hover:to-indigo-500 text-xs sm:text-sm font-semibold w-fit shadow-[0_0_20px_rgba(99,102,241,0.3)]"
+            className="flex items-center gap-2.5 px-4 py-2.5 rounded bg-gradient-to-r from-blue-600 via-blue-500 to-blue-600 hover:from-blue-500 hover:to-blue-400 text-white text-xs sm:text-sm font-semibold w-fit hover:scale-105 active:scale-95 transition-all cursor-pointer"
           >
             <span>View All on GitHub</span>
             <GithubIcon />
@@ -55,6 +58,8 @@ const Project = () => {
                     <img
                       src={project.image}
                       alt={project.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
@@ -83,7 +88,7 @@ const Project = () => {
                         {project.tags.map((tag, idx) => (
                           <span
                             key={idx}
-                            className={`px-3 py-1 text-xs font-semibold rounded-lg border ${tagColorMap[tag] || 'bg-blue-950/70 border-blue-500/40 text-blue-300'}`}
+                            className={`px-3 py-1 text-xs font-semibold rounded ${tagColorMap[tag] || 'bg-blue-950/70 border-blue-500/40 text-blue-300'}`}
                           >
                             {tag}
                           </span>
@@ -109,36 +114,40 @@ const Project = () => {
         </div>
 
         {/* CTA Banner Card: Have an idea in mind? */}
-        <div className="mt-20 w-full bg-[#070b19]/90  backdrop-blur-2xl rounded-2xl border border-indigo-500/40 p-6 sm:p-8 lg:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.85)] flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 relative overflow-hidden group">
-          {/* Site Theme Blue & Indigo Glow Ambient Accents */}
-          <div className="absolute top-0 right-0 w-96 h-96 bg-blue-600/20 rounded-full blur-[110px] pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-96 h-96 bg-indigo-600/20 rounded-full blur-[110px] pointer-events-none" />
+        <CardCanvas className="mt-20">
+          <Card>
+            <div className="p-6 sm:p-8 lg:p-10 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 relative overflow-hidden group">
+              {/* Left Side: Text Content & CTA Button */}
+              <div className="w-full md:w-1/2 relative z-10 flex flex-col items-center md:items-start text-center md:text-left">
+                <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-2">
+                  Have an idea in mind?
+                </h3>
+                <p className="text-gray-300 text-sm sm:text-base font-medium mb-5 flex items-center gap-2">
+                  Let's build something amazing together! 🚀
+                </p>
 
-          {/* Left Side: Text Content & CTA Button */}
-          <div className="w-full md:w-1/2 relative z-10 flex flex-col items-center md:items-start text-center md:text-left">
-            <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-2">
-              Have an idea in mind?
-            </h3>
-            <p className="text-gray-300 text-sm sm:text-base font-medium mb-5 flex items-center gap-2">
-              Let's build something amazing together! 🚀
-            </p>
+                <a href="#contact">
+                  <button className="flex items-center gap-2.5 px-4 py-2.5 rounded bg-gradient-to-r from-blue-600 via-blue-500 to-blue-600 hover:from-blue-500 hover:to-blue-400 text-white text-xs sm:text-sm font-semibold w-fit hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                    Let's Connect
+                  </button>
+                </a>
+              </div>
 
-            <button className="flex items-center gap-2.5 px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-500 hover:to-indigo-500 text-xs sm:text-sm font-semibold w-fit shadow-[0_0_20px_rgba(99,102,241,0.3)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
-              Let's Connect
-            </button>
-          </div>
-
-          {/* Right Side: Collaboration Lightbulb 3D Illustration */}
-          <div className="w-full md:w-1/2 flex justify-center md:justify-end relative z-10">
-            <div className="relative w-full max-w-[380px] sm:max-w-[480px] lg:max-w-[540px]">
-              <img
-                src="/connect-illustration.png"
-                alt="Let's Connect Illustration"
-                className="w-full h-auto object-contain drop-shadow-[0_15px_30px_rgba(59,130,246,0.35)] group-hover:scale-105 transition-transform duration-500 rounded-2xl"
-              />
+              {/* Right Side: Collaboration Lightbulb 3D Illustration */}
+              <div className="w-full md:w-1/2 flex justify-center md:justify-end relative z-10">
+                <div className="relative w-full max-w-[380px] sm:max-w-[480px] lg:max-w-[540px]">
+                  <img
+                    src="/connect-illustration.png"
+                    alt="Let's Connect Illustration"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-auto object-contain drop-shadow-[0_15px_30px_rgba(59,130,246,0.35)] group-hover:scale-105 transition-transform duration-500 rounded-2xl"
+                  />
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
+          </Card>
+        </CardCanvas>
       </div>
     </section>
   )

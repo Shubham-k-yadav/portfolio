@@ -52,9 +52,14 @@ div {
   font-style: normal;
 }
 
-html,
+html {
+  scroll-behavior: smooth !important;
+  -webkit-overflow-scrolling: touch;
+}
+
 body {
   overflow-x: hidden;
+  width: 100%;
 }
 
 .animate-float-subtle {
@@ -166,10 +171,6 @@ body {
   width: 100%;
   height: 100%;
   padding: 1.25rem 0.75rem;
-}
-
-.card-backdrop {
-  display: none;
 }
 
 .glow-card {
