@@ -92,13 +92,13 @@ export const projectsData = [
   },
   {
     id: 2,
-    title: 'MedLink',
+    title: 'Swasthya-Setu',
     description: 'Blockchain-based healthcare platform for secure medical records and doctor-patient communication.',
     tags: ['Next.js', 'Node.js', 'MongoDB', 'Solidity'],
-    github: 'https://github.com/Shubham-k-yadav/medlink',
-    githubText: 'github.com/Shubham-k-yadav/medlink',
+    github: 'https://github.com/Shubham-k-yadav/SwasthyaSetu',
+    githubText: 'github.com/Shubham-k-yadav/SwasthyaSetu',
     image: '/medlink.png',
-    liveUrl: 'https://github.com/Shubham-k-yadav/medlink',
+    liveUrl: 'https://swasthya-setu-0.vercel.app/',
   },
 ]
 

@@ -58,7 +58,7 @@ const Achievements = () => {
                     </h3>
 
                     <h4 className="text-5xl sm:text-6xl font-black bg-gradient-to-r from-yellow-600 via-yellow-700 to-yellow-800 bg-clip-text text-transparent  tracking-tighter mt-1">
-                      450+
+                      550+
                     </h4>
 
                     <p className="text-xs font-extrabold text-slate-200 uppercase tracking-widest mt-1">
@@ -105,7 +105,7 @@ const Achievements = () => {
                     </h3>
 
                     <h4 className="text-5xl sm:text-6xl font-black bg-gradient-to-r from-red-700 via-red-800 to-red-900 text-transparent bg-clip-text tracking-tighter mt-1">
-                      1277
+                      1433
                     </h4>
 
                     <p className="text-xs font-extrabold text-slate-300 uppercase tracking-widest mt-1">
